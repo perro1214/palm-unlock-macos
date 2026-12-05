@@ -1,0 +1,18 @@
+# Build outputs
+*.o
+*.so
+*.dylib
+palm_auth
+PalmUnlock.app/
+build/
+
+# Biometric data, captures, and logs (never commit)
+captures/
+*.pvdb
+*.png
+*.pgm
+*.log
+
+# macOS / Editor metadata
+.DS_Store
+.vscode/
